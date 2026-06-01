@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_home"
+            android:icon="@drawable/home_icon"
+            android:title="Начало" />
+        <item
+            android:id="@+id/nav_profile"
+            android:icon="@drawable/person_icon"
+            android:title="Моят Профил" />
+        <item
+            android:id="@+id/nav_favorites"
+            android:icon="@drawable/heart_icon"
+            android:title="Любими дестинации" />
+    </group>
+
+    <item android:title="Услуги и резервации">
+        <menu>
+            <item
+                android:id="@+id/nav_housing"
+                android:icon="@drawable/hotel_icon"
+                android:title="Хотели и къщи" />
+            <item
+                android:id="@+id/nav_flights"
+                android:icon="@drawable/airplane_icon"
+                android:title="Полети" />
+            <item
+                android:id="@+id/nav_cars"
+                android:icon="@drawable/car_icon"
+                android:title="Коли под наем" />
+            <item
+                android:id="@+id/nav_cruises"
+                android:icon="@drawable/boat_icon"
+                android:title="Круизи" />
+        </menu>
+    </item>
+
+    <item android:title="Още">
+        <menu>
+
+            <item
+                android:id="@+id/giftBtn"
+                android:icon="@drawable/card_icon"
+                android:title="Gift Cards" />
+        </menu>
+    </item>
+
+    <item android:title="Управление">
+        <menu>
+            <item
+                android:id="@+id/nav_settings"
+                android:icon="@drawable/settings_icon"
+                android:title="Настройки" />
+            <item
+                android:id="@+id/nav_logout"
+                android:icon="@drawable/logout_icon"
+                android:title="Изход" />
+        </menu>
+    </item>
+</menu>

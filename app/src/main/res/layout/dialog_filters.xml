@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="@drawable/white_button_background">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Избери филтри"
+        android:textColor="#333333"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="16dp"/>
+
+    <CheckBox
+        android:id="@+id/checkHotel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Навън сред природата"
+        android:textSize="16sp"
+        android:layout_marginBottom="8dp"/>
+
+    <CheckBox
+        android:id="@+id/checkCamping"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Тишина"
+        android:textSize="16sp"
+        android:layout_marginBottom="8dp"/>
+
+    <CheckBox
+        android:id="@+id/checkMountain"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Спа преживявания"
+        android:textSize="16sp"
+        android:layout_marginBottom="8dp"/>
+
+    <CheckBox
+        android:id="@+id/checkBeach"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Купони"
+        android:textSize="16sp"
+        android:layout_marginBottom="24dp"/>
+
+    <CheckBox
+        android:id="@+id/checkRelaks"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Релакс"
+        android:textSize="16sp"
+        android:layout_marginBottom="24dp"/>
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnApplyFilters"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="Приложи и търси"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:background="@color/orange" />
+</LinearLayout>

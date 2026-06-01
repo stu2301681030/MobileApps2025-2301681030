@@ -1,0 +1,16 @@
+<resources>
+
+    <style name="Base.Theme.Project136" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:statusBarColor">#575757</item>
+    </style>
+
+    <string name="app_name">TravelApp</string>
+
+    <style name="CircleImage">
+        <item name="cornerSize">50%</item>
+    </style>
+
+    <style name="RoundedItem">
+        <item name="cornerSize">12dp</item>
+    </style>
+</resources>

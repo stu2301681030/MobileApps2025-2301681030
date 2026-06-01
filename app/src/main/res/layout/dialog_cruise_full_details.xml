@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="350dp"
+    android:layout_height="wrap_content"
+    android:background="@android:color/transparent">
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:cardCornerRadius="25dp"
+        xmlns:app="http://schemas.android.com/apk/res-auto">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                android:id="@+id/tvFullTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Средиземноморска мечта"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="#003580"/>
+
+            <TextView
+                android:id="@+id/tvFullDesc"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Описание..."
+                android:textSize="15sp"
+                android:textColor="#444"/>
+
+            <TextView
+                android:id="@+id/tvActivities"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="🎭 Занимания: Театър, Казино, Басейни, Аквапарк."
+                android:textStyle="italic"/>
+
+            <TextView
+                android:id="@+id/tvFullPrice"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15dp"
+                android:text="Цена: $1499"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#2E7D32"/>
+
+            <Button
+                android:id="@+id/btnCloseFull"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15dp"
+                android:text="Назад към картата"
+                android:backgroundTint="#003580"/>
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+</ScrollView>

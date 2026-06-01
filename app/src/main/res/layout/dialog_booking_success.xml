@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="30dp"
+    android:background="@drawable/bg_white_rounded">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🎫 Моите Резервации"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="#0D233E"
+        android:layout_marginBottom="15dp"/>
+
+    <TextView
+        android:id="@+id/tvPassengerName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Пътник: "
+        android:textSize="16sp"
+        android:layout_marginBottom="10dp"/>
+
+    <TextView
+        android:id="@+id/tvSuccessDetails"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Детайли: "
+        android:textSize="16sp"
+        android:layout_marginBottom="20dp"/>
+
+    <Button
+        android:id="@+id/btnSuccessClose"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="ЗАТВОРИ"
+        style="@style/Widget.MaterialComponents.Button.TextButton"
+        android:textColor="#673AB7"
+        android:layout_gravity="end"/>
+</LinearLayout>
